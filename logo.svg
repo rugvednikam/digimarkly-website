@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="dm-bg" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A44C2"/>
+      <stop offset="100%" stop-color="#002D9B"/>
+    </linearGradient>
+    <linearGradient id="dm-accent" x1="68" y1="24" x2="104" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFB95F"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="32" fill="url(#dm-bg)"/>
+  <!-- Stylized D monogram -->
+  <path d="M36 34H62C80.7777 34 94 46.8 94 64C94 81.2 80.7777 94 62 94H36V34Z" stroke="#FFFFFF" stroke-width="11" stroke-linejoin="round"/>
+  <!-- Dynamic upward growth arrow inside/rising -->
+  <path d="M52 74L76 50M76 50H59M76 50V67" stroke="url(#dm-accent)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
